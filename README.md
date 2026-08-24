@@ -309,36 +309,7 @@ I'm currently deepening my knowledge and practical experience in:
 
 ---
 
-# 📊 GitHub Stats
 
-<p align="center">
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=Vishwanathamrish&show_icons=true&hide_border=true&count_private=true&include_all_commits=true"
-    alt="Vishwanath's GitHub Stats"
-  />
-</p>
-
-<p align="center">
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vishwanathamrish&layout=compact&hide_border=true&langs_count=8"
-    alt="Top Languages"
-  />
-</p>
-
----
-
-# 🔥 GitHub Activity
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com/?user=Vishwanathamrish&hide_border=true"
-    alt="GitHub Streak"
-  />
-</p>
-
----
 
 # 💡 Engineering Philosophy
 
