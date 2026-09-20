@@ -10,7 +10,7 @@
   <a href="https://vishwanath-portfolio-flax.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-View_My_Work-FF5722?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
-  <a href="https://www.linkedin.com/in/vishwanath-r-4a940721b">
+  <a href="https://www.linkedin.com/in/vishwanath-rajendran-4a940721b/">
     <img src="https://img.shields.io/badge/LinkedIn-Vishwanath_R-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/Vishwanathamrish">
