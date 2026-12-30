@@ -1,17 +1,17 @@
-# Hi 👋, I'm Vishwanath R
+# Hi 👋, I'm Vishwanath Rajendran
 
-### AI Engineer | Generative AI • LLMs • RAG • Agentic AI • Python • FastAPI
+### AI Engineer & IT Support Engineer | Generative AI • Agentic AI • RAG • Automation • Python • FastAPI
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=AI+Engineer+%7C+Generative+AI;Building+LLM+%26+RAG+Applications;Developing+Agentic+AI+Systems;Python+%7C+FastAPI+%7C+Vector+Databases;Building+AI+Solutions+for+Real-World+Problems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=AI+Engineer+%26+IT+Support+Engineer;Generative+AI+%7C+Agentic+AI+%7C+RAG+%7C+Automation;Building+LLM+%26+RAG+Applications;Developing+Agentic+AI+Systems;Python+%7C+FastAPI+%7C+Vector+Databases;Building+AI+Solutions+for+Real-World+Problems" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <a href="https://vishwanath-portfolio-flax.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-View_My_Work-FF5722?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
-  <a href="https://www.linkedin.com/in/vishwanath-rajendran-4a940721b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Vishwanath_R-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/vishwanath-rajendran/">
+    <img src="https://img.shields.io/badge/LinkedIn-Vishwanath_Rajendran-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/Vishwanathamrish">
     <img src="https://img.shields.io/badge/GitHub-Vishwanathamrish-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
@@ -22,7 +22,7 @@
 
 ## 👨‍💻 About Me
 
-I'm an **AI Engineer with 1+ year of professional experience** building AI-powered applications, Generative AI solutions, and backend systems.
+I'm an **AI Engineer at DigiDARA AI and IT Support Engineer at LAVAJET** building AI-powered applications, Generative AI solutions, and backend systems.
 
 My work focuses on transforming AI concepts into practical applications using **Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), AI Agents, NLP, Machine Learning, vector databases, and backend APIs**.
 
@@ -37,7 +37,10 @@ I enjoy working across the complete AI application lifecycle — from **data pro
 * 📊 Strong foundation in **Machine Learning & Data Science**
 * 🧪 Focused on **AI evaluation, reliability & production readiness**
 * 🚀 Exploring advanced **Agentic AI & enterprise AI architectures**
-* 📍 Based in the **UAE**
+* 📍 Based in **Al Ain, UAE**
+* 💼 IT Support Engineer at **LAVAJET** — keeping technology running
+* 🤖 AI Engineer at **DigiDARA AI** — building intelligent systems
+* 🏠 Currently building a **Real Estate AI project** (ongoing)
 
 ---
 
@@ -107,10 +110,14 @@ I enjoy working across the complete AI application lifecycle — from **data pro
 ### ⚙️ DevOps & Engineering Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,linux" alt="Development Tools"/>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode" alt="Development Tools"/>
 </p>
 
-`Docker` • `Git` • `GitHub` • `VS Code` • `Linux` • `Nginx` • `Gunicorn`
+`Docker` • `Git` • `GitHub` • `VS Code` • `Nginx` • `Gunicorn`
+
+### 🖥️ IT Support
+
+`IT Support` • `Troubleshooting` • `Automation` • `User Support` • `Systems Support`
 
 ---
 
@@ -331,7 +338,7 @@ I'm interested in opportunities involving:
   <img src="https://img.shields.io/badge/🌐_Portfolio-Explore_My_Work-FF5722?style=for-the-badge" alt="Portfolio"/>
 </a>
 
-<a href="https://www.linkedin.com/in/vishwanath-r-4a940721b">
+<a href="https://www.linkedin.com/in/vishwanath-rajendran">
   <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
