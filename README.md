@@ -22,7 +22,7 @@
 
 ## 👨‍💻 About Me
 
-I'm an **AI Engineer at DigiDARA AI and IT Support Engineer at LAVAJET** building AI-powered applications, Generative AI solutions, and backend systems.
+I'm an **AI Engineer with experience at DigiDARA Technologies (May 2025–Oct 2026), now IT Support Engineer at LAVAJET in Al Ain, UAE** building AI-powered applications, Generative AI solutions, and backend systems.
 
 My work focuses on transforming AI concepts into practical applications using **Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), AI Agents, NLP, Machine Learning, vector databases, and backend APIs**.
 
@@ -39,7 +39,7 @@ I enjoy working across the complete AI application lifecycle — from **data pro
 * 🚀 Exploring advanced **Agentic AI & enterprise AI architectures**
 * 📍 Based in **Al Ain, UAE**
 * 💼 IT Support Engineer at **LAVAJET** — keeping technology running
-* 🤖 AI Engineer at **DigiDARA AI** — building intelligent systems
+* 🤖 Previously AI Engineer at **DigiDARA Technologies (May 2025–Oct 2026)** — building intelligent systems
 * 🏠 Currently building a **Real Estate AI project** (ongoing)
 
 ---
